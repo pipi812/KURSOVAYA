@@ -1,0 +1,10 @@
+<resources xmlns:tools="http://android.com">
+    <!-- Базовая тема приложения -->
+    <style name="Base.Theme.MyApplication" parent="Theme.AppCompat.Light.NoActionBar">
+        <!-- Твои цвета (можешь оставить старые) -->
+        <item name="colorPrimary">#A52A2A</item>
+        <item name="android:statusBarColor">#A52A2A</item>
+    </style>
+
+    <style name="Theme.MyApplication" parent="Base.Theme.MyApplication" />
+</resources>

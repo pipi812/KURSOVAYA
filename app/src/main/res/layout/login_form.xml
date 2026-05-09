@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://android.com"
+    xmlns:tools2="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#A52A2A">
+
+    <!-- Верхняя половина с картинкой -->
+    <ImageView
+        android:id="@+id/background_image"
+        android:layout_width="match_parent"
+        android:layout_height="350dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/cars"
+        android:contentDescription="@null" />
+
+    <!-- Полупрозрачный красноватый слой поверх картинки -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="350dp"
+        android:background="#885A1D1D" />
+
+    <!-- Белая карточка с формой -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_margin="24dp"
+        android:background="@drawable/bg_white_card"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Заголовок -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginBottom="24dp"
+            android:text="Вход в Автосалон 24/7"
+            android:textColor="#000000"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            tools:ignore="HardcodedText" />
+
+        <!-- Поле Логин -->
+        <EditText
+            android:id="@+id/login_user"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginBottom="16dp"
+            android:background="@android:drawable/editbox_background"
+            android:hint="Введите логин"
+            android:inputType="textPersonName"
+            android:padding="8dp"
+            android:textSize="14sp"
+            tools2:text="Введите логин"
+            tools:ignore="Autofill,TextFields" />
+
+        <!-- Поле Пароль -->
+        <EditText
+            android:id="@+id/login_password"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginBottom="16dp"
+            android:background="@android:drawable/editbox_background"
+            android:hint="Пароль"
+            android:inputType="textPassword"
+            android:padding="8dp"
+            android:textSize="14sp"
+            tools:ignore="Autofill" />
+
+        <!-- Кнопка Войти -->
+        <Button
+            android:id="@+id/btn_login_submit"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_red_button"
+            android:text="Войти"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            tools:ignore="HardcodedText" />
+
+        <!-- Ссылка забыли пароль -->
+        <TextView
+            android:id="@+id/txt_forgot_password"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="12dp"
+            android:text="Забыли логин или пароль?"
+            android:textColor="#A52A2A"
+            android:textSize="12sp"
+            tools:ignore="HardcodedText" />
+
+        <!-- Кнопка Регистрация -->
+        <Button
+            android:id="@+id/btn_open_registration"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_red_button"
+            android:text="Регистрация"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            tools:ignore="HardcodedText" />
+
+    </LinearLayout>
+
+</FrameLayout>

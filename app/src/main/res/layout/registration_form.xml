@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://android.com"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#A52A2A">
+
+    <!-- Верхняя половина с картинкой -->
+    <ImageView
+        android:id="@+id/background_image"
+        android:layout_width="match_parent"
+        android:layout_height="350dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/cars"
+        android:contentDescription="@null" />
+
+    <!-- Полупрозрачный красноватый слой -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="350dp"
+        android:background="#44A52A2A" />
+
+    <!-- Белая карточка с формой -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_margin="24dp"
+        android:background="@drawable/bg_white_card"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Заголовок -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginBottom="24dp"
+            android:text="Регистрация"
+            android:textColor="#000000"
+            android:textSize="22sp"
+            android:textStyle="normal"
+            tools:ignore="HardcodedText" />
+
+        <!-- Поле Логин -->
+        <EditText
+            android:id="@+id/reg_login"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginBottom="16dp"
+            android:background="@android:drawable/editbox_background"
+            android:hint="Введите логин"
+            android:inputType="textPersonName"
+            android:padding="8dp"
+            android:textSize="14sp"
+            tools:ignore="Autofill,TextFields" />
+
+        <!-- Поле Пароль -->
+        <EditText
+            android:id="@+id/reg_password"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginBottom="16dp"
+            android:background="@android:drawable/editbox_background"
+            android:hint="Пароль"
+            android:inputType="textPassword"
+            android:padding="8dp"
+            android:textSize="14sp"
+            tools:ignore="Autofill" />
+
+        <!-- Поле Повторите пароль -->
+        <EditText
+            android:id="@+id/reg_password_confirm"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginBottom="16dp"
+            android:background="@android:drawable/editbox_background"
+            android:hint="Повторите пароль"
+            android:inputType="textPassword"
+            android:padding="8dp"
+            android:textSize="14sp"
+            tools:ignore="Autofill" />
+
+        <!-- Поле Номер телефона -->
+        <EditText
+            android:id="@+id/reg_phone"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginBottom="24dp"
+            android:background="@android:drawable/editbox_background"
+            android:hint="Номер телефона"
+            android:inputType="phone"
+            android:padding="8dp"
+            android:textSize="14sp"
+            tools:ignore="Autofill" />
+
+        <!-- Кнопка Регистрация -->
+        <Button
+            android:id="@+id/btn_register_submit"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_red_button"
+            android:text="Регистрация"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            tools:ignore="HardcodedText" />
+
+    </LinearLayout>
+
+</FrameLayout>
